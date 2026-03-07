@@ -30,7 +30,7 @@ The PR should have no conflicts with the base branch. Check again (e.g. are the 
 Only if the workflow has successfully passed, you can start preparing the release. Modify the following files (e.g. using the GitHub GUI)
 
 - [ ] `pyproject.toml`: update the version (only minor; e.g. 1.x). This mirrors the mite_data version
-- [ } `CHANGELOG.md`: update the changelog and describe the new release
+- [ ] `CHANGELOG.md`: update the changelog and describe the new release
 
 Then, prepare the new release using the GitHub GUI
 
