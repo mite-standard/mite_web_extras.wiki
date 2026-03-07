@@ -11,9 +11,11 @@ Additionally, a new release also needs to be created in this repository. Why? Be
 #### 1) Prepare artifacts
 
 Go to the Actions tab and select `Prepare release`
+
 <img width="337" height="139" alt="image" src="https://github.com/user-attachments/assets/868d36cf-3cf3-4281-a5fc-53c34c3e3293" />
 
 Hit `Run workflow`. This will automatically update all artifacts and create a new pull request (PR). This process can take a few minutes and must pass. If if fails, investigate, fix, and repeat.
+
 <img width="366" height="173" alt="image" src="https://github.com/user-attachments/assets/4999d93d-78e7-4b03-9905-922aa55c09a2" />
 
 
