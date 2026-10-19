@@ -27,10 +27,14 @@ The PR should have no conflicts with the base branch. Check again (e.g. are the 
 
 ### 3) Prepare the release
 
-Only if the workflow has successfully passed, you can start preparing the release. Modify the following files (e.g. using the GitHub GUI)
+*Nota bene: This section requires an offline installation of `mite_web_extras`*
+
+Only if the workflow has successfully passed, you can start preparing the release. Modify the following files.
 
 - [ ] `pyproject.toml`: update the version (only minor; e.g. 1.x). This mirrors the mite_data version
 - [ ] `CHANGELOG.md`: update the changelog and describe the new release
+- [ ] Run `uv lock --upgrade && uv sync` to update the lock file
+
 
 Then, prepare the new release using the GitHub GUI
 
